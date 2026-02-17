@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | NEXORA Suite</title>
+    <meta name="description" content="Explore the NEXORA Suite: Flow, Insight, Sync, and Secure.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+
+<body>
+
+    <!-- Scroll Progress -->
+    <div id="scroll-progress"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo-container">
+                <div class="logo-mark">
+                    <div class="logo-shape shape-1"></div>
+                    <div class="logo-shape shape-2"></div>
+                </div>
+                <span class="logo-text">NEXORA</span>
+            </a>
+
+            <nav class="nav-desktop">
+                <a href="products.html" class="nav-link" style="color: var(--text);">Products</a>
+                <a href="security.html" class="nav-link">Security</a>
+                <a href="#" class="nav-link">Resources</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+        <div class="mobile-menu">
+            <a href="products.html">Products</a>
+            <a href="security.html">Security</a>
+            <a href="#">Resources</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Search & Filter Section -->
+        <section class="section-padding" style="background-color: var(--surface);">
+            <div class="container">
+                <div class="search-container text-center fade-in">
+                    <h1 style="margin-bottom: var(--space-md);">Find the right tool.</h1>
+
+                    <div class="search-bar-wrapper">
+                        <span class="material-symbols-outlined search-icon">search</span>
+                        <input type="text" id="product-search" placeholder="Search products, features, solutions..."
+                            aria-label="Search products">
+                    </div>
+
+                    <div class="filter-pills">
+                        <button class="filter-pill active" data-filter="all">All</button>
+                        <button class="filter-pill" data-filter="collaboration">Collaboration</button>
+                        <button class="filter-pill" data-filter="ai">AI</button>
+                        <button class="filter-pill" data-filter="security">Security</button>
+                        <button class="filter-pill" data-filter="automation">Automation</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Grid -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="product-grid" id="products-list">
+                    <!-- Nexora Flow (Automation) -->
+                    <a href="product-detail.html?product=flow" class="product-card fade-in" data-category="automation">
+                        <div class="visual-pattern pattern-flow" style="height: 200px; margin-bottom: var(--space-md);">
+                        </div>
+                        <h3>Nexora Flow</h3>
+                        <p>Automate workflows across teams and tools with visual builders.</p>
+                        <span class="link-arrow">Learn more <span
+                                class="material-symbols-outlined">arrow_forward</span></span>
+                    </a>
+
+                    <!-- Nexora Insight (AI) -->
+                    <a href="product-detail.html?product=insight" class="product-card fade-in" data-category="ai"
+                        style="transition-delay: 0.1s;">
+                        <div class="visual-pattern pattern-insight"
+                            style="height: 200px; margin-bottom: var(--space-md);"></div>
+                        <h3>Nexora Insight</h3>
+                        <p>AI-powered analytics that turn raw data into actionable strategy.</p>
+                        <span class="link-arrow">Learn more <span
+                                class="material-symbols-outlined">arrow_forward</span></span>
+                    </a>
+
+                    <!-- Nexora Sync (Collaboration) -->
+                    <a href="product-detail.html?product=sync" class="product-card fade-in"
+                        data-category="collaboration" style="transition-delay: 0.2s;">
+                        <div class="visual-pattern pattern-sync" style="height: 200px; margin-bottom: var(--space-md);">
+                        </div>
+                        <h3>Nexora Sync</h3>
+                        <p>Real-time collaboration docs, whiteboards, and project tracking.</p>
+                        <span class="link-arrow">Learn more <span
+                                class="material-symbols-outlined">arrow_forward</span></span>
+                    </a>
+
+                    <!-- Nexora Secure (Security) -->
+                    <a href="product-detail.html?product=secure" class="product-card fade-in" data-category="security"
+                        style="transition-delay: 0.3s;">
+                        <div class="visual-pattern"
+                            style="height: 200px; margin-bottom: var(--space-md); background: #e6f4ea; display: flex; align-items: center; justify-content: center;">
+                            <span class="material-symbols-outlined"
+                                style="font-size: 64px; color: var(--green);">lock</span>
+                        </div>
+                        <h3>Nexora Secure</h3>
+                        <p>Enterprise-grade security, compliance, and identity management.</p>
+                        <span class="link-arrow">Learn more <span
+                                class="material-symbols-outlined">arrow_forward</span></span>
+                    </a>
+
+                    <!-- Nexora Connect (New) -->
+                    <a href="product-detail.html?product=connect" class="product-card fade-in"
+                        data-category="automation" style="transition-delay: 0.4s;">
+                        <div class="visual-pattern"
+                            style="height: 200px; margin-bottom: var(--space-md); background: #e8f0fe; display: flex; align-items: center; justify-content: center;">
+                            <span class="material-symbols-outlined"
+                                style="font-size: 64px; color: var(--blue);">hub</span>
+                        </div>
+                        <h3>Nexora Connect</h3>
+                        <p>Unified API gateway for seamless internal and external service integration.</p>
+                        <span class="link-arrow">Learn more <span
+                                class="material-symbols-outlined">arrow_forward</span></span>
+                    </a>
+
+                    <!-- Nexora Build (New) -->
+                    <a href="product-detail.html?product=build" class="product-card fade-in" data-category="automation"
+                        style="transition-delay: 0.5s;">
+                        <div class="visual-pattern"
+                            style="height: 200px; margin-bottom: var(--space-md); background: #fff8e1; display: flex; align-items: center; justify-content: center;">
+                            <span class="material-symbols-outlined"
+                                style="font-size: 64px; color: var(--yellow);">build</span>
+                        </div>
+                        <h3>Nexora Build</h3>
+                        <p>Developer platform for shipping code faster with automated CI/CD pipelines.</p>
+                        <span class="link-arrow">Learn more <span
+                                class="material-symbols-outlined">arrow_forward</span></span>
+                    </a>
+                </div>
+
+                <div id="no-results" class="text-center" style="display: none; padding: var(--space-xl);">
+                    <h3>No products found.</h3>
+                    <p>Try adjusting your search or filters.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Products</h3>
+                <a href="#">Flow</a>
+                <a href="#">Insight</a>
+                <a href="#">Sync</a>
+                <a href="#">Secure</a>
+            </div>
+            <div class="footer-col">
+                <h3>Company</h3>
+                <a href="#">About</a>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+                <a href="#">Press</a>
+            </div>
+            <div class="footer-col">
+                <h3>Resources</h3>
+                <a href="#">Documentation</a>
+                <a href="#">Status</a>
+                <a href="#">Community</a>
+                <a href="#">Help Center</a>
+            </div>
+            <div class="footer-col">
+                <h3>Legal</h3>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Security</a>
+                <p>&copy; 2024 NEXORA Suite.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
